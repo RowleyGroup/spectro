@@ -73,3 +73,16 @@ If you change `spectro_gui.py` or `spectro_simple.py`, copy it to the other fold
 
 Settings and calibration are saved in `spectro_config.json` next to the app. That file
 is specific to each spectrometer, so it isn't in the repository.
+
+## Extending it
+
+Contributions and forks are welcome. [`CLAUDE.md`](CLAUDE.md) explains how the code is
+organised, the rules for keeping the macOS and Ubuntu copies in step, and how to test
+changes with the Simulator. [Claude Code](https://claude.com/claude-code) reads it
+automatically, so you can open the repository in Claude Code and ask for a feature
+directly. `tools/take_screenshots.py` regenerates the screenshots above.
+
+## License
+
+[MIT](LICENSE). You may use, modify and redistribute it, including commercially, as
+long as the copyright notice is kept.

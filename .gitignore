@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+csv/
+spectro_config.json
+.DS_Store
